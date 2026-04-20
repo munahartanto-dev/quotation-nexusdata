@@ -299,12 +299,11 @@
         @media print {
             @page {
                 size: A4;
-                margin: 0;
+                margin: 10mm 12mm;
             }
 
             html, body {
                 width: 210mm;
-                height: 297mm;
                 background: #fff;
             }
 
@@ -314,6 +313,7 @@
                 background: #fff;
                 padding: 0;
                 margin: 0;
+                font-size: 12px;
             }
 
             .doc {
@@ -327,21 +327,33 @@
             .kop {
                 -webkit-print-color-adjust: exact;
                 print-color-adjust: exact;
+                padding: 16px 20px;
             }
             .doc-title-band {
                 -webkit-print-color-adjust: exact;
                 print-color-adjust: exact;
+                padding: 10px 20px;
             }
             .price-box {
                 -webkit-print-color-adjust: exact;
                 print-color-adjust: exact;
+                break-inside: avoid;
             }
             .meta-card {
                 -webkit-print-color-adjust: exact;
                 print-color-adjust: exact;
+                break-inside: avoid;
             }
 
-            .doc-body { padding: 20px 32px 32px; }
+            .doc-body { padding: 14px 20px 20px; }
+
+            .section { margin-bottom: 14px; break-inside: avoid; }
+
+            .doc-body p, .doc-body li { font-size: 12px; }
+
+            li { break-inside: avoid; }
+
+            h2 { font-size: 13px; }
         }
 
         /* ── MOBILE ── */
